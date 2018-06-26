@@ -1,0 +1,1 @@
+A simple plugin to randomize the texture of any object.
